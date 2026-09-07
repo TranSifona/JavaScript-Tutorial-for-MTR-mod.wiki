@@ -2,7 +2,7 @@
 
 One of the most popular applications of scripting for MTR mod is to mimic real-world LCD or LED screens on vehicles. However, many people often stuck at moving it - If the screen isn't properly positioned, then you won't see it regardless of how many cool effects you've added.
 
-## Challenging, but no worries
+## Challenging, but there are hacks
 
 Across different vehicles, the 3D model may differ significantly, so there're no simple presets to make your screen perfectly aligned to the position you want. The good news is, we'll introduce you a few helper tools, so you won't need to struggle for adjusting the parameters.
 
@@ -16,43 +16,43 @@ If you already got your screen positioned at a good place, you may skip to the [
 
 The [Template Resource Pack](https://modrinth.com/resourcepack/mtr-mod-m-train-with-infopanels) contains the basic code structure for controlling screen positioning.
 
-> /* [SCREEN CONFIGURATIONS] */
-> let infoPanelConfig = {
-
->  "version": 1,
->  "texSize": [2000, 400],
->  "slots": [
->    {
->      "name": "info-panel",
->      "texArea": [0, 0, 2000, 400],
+> /* \[SCREEN CONFIGURATIONS\] */  
+> let infoPanelConfig = {  
 >
->    // "pos" controls the position of every vertex
->    "pos": [
->      [
->        [0.6595, 2.088, -0.4],
->        [0.7775, 2.02, -0.4],
->        [0.7775, 2.02, 0.4],
->        [0.6595, 2.088, 0.4]
->      ],
->      [
->        [-0.6595, 2.088, 0.4],
->        [-0.7775, 2.02, 0.4],
->        [-0.7775, 2.02, -0.4],
->        [-0.6595, 2.088, -0.4]
->      ]
->    ],
+>  "version": 1,  
+>  "texSize": \[2000, 400\],  
+>  "slots": \[  
+>    {  
+>      "name": "info-panel",  
+>      "texArea": \[0, 0, 2000, 400\],  
 >
->    // "offsets" controls the transform distance of the screen
->    "offsets": [
->      [0.0, 0.0, 7.5],
->      [0.0, 0.0, 2.5],
->      [0.0, 0.0, -2.5],
->      [0.0, 0.0, -7.5]
->    ]
->  }
-> ]
+>    // "pos" controls the position of every vertex  
+>    "pos": \[  
+>      \[  
+>        \[0.6595, 2.088, -0.4\],  
+>        \[0.7775, 2.02, -0.4\],  
+>        \[0.7775, 2.02, 0.4\],  
+>        \[0.6595, 2.088, 0.4\]  
+>      \],  
+>      \[  
+>        \[-0.6595, 2.088, 0.4\],  
+>        \[-0.7775, 2.02, 0.4\],  
+>        \[-0.7775, 2.02, -0.4\],  
+>        \[-0.6595, 2.088, -0.4\]  
+>      \]  
+>    \],  
 >
-> };
+>    // "offsets" controls the transform distance of the screen  
+>    "offsets": \[  
+>      \[0.0, 0.0, 7.5\],  
+>      \[0.0, 0.0, 2.5\],  
+>      \[0.0, 0.0, -2.5\],  
+>      \[0.0, 0.0, -7.5\]  
+>    \]  
+>  }  
+> \]  
+>
+> };  
 
 - **let infoPanelConfig** - create a setting for the screen to use later
 - **version** - currently fixed as 1, might be a reserved value for NTE or JCM mod
@@ -68,9 +68,9 @@ The main challenge comes from adjusting the values in pos and offsets.
 
 The pos section looks like some nested arrays:
 
-> Level 1 (L1): "pos" = L1
-> Level 2 (L2): "pos" = [L2, L2]
-> Level 3 (L3): "pos" = [[L3, L3, L3, L3], [L3, L3, L3, L3]]
+> Level 1 (L1): "pos" = L1  
+> Level 2 (L2): "pos" = \[L2, L2\]  
+> Level 3 (L3): "pos" = \[ \[L3, L3, L3, L3\], \[L3, L3, L3, L3\] \]
 
 There are two L2 arrays. Each L2 array represents a unique position of the screen. In the case of M-Train with InfoPanels,
 
@@ -99,7 +99,7 @@ It is often seen on vehicles with repeated structures, like doors and windows. U
 
 The offsets section can move and copy all screens defined in the pos section while keeping their facing. It contains a big array that holds 4 small arrays, each containing 3 values:
 
-> "offsets": [[value 1, value 2, value 3], [...], [...], [...]]
+> "offsets": \[ \[value 1, value 2, value 3\], \[...\], \[...\], \[...\] \]  
 
 - The number of small arrays means how many screens you want to share the same facing
 - The 3 values inside each small array controls how far to move the screen. They represent the coordinates of the screen in respect to the train's direction when leaving the depot, just like the coordinates of a vertex in the pos section.
@@ -112,18 +112,28 @@ Now, you might want to try adjusting the values to align with your desired posit
 
 The good news is, there are some tools to help you find the values for positioning.
 
-### 3D modelling software - vertex control
+### BlockBench and Blender
 
-Many 3D modelling software come with a vertex control feature to let you see and modify the coordinates of every vertex. Here, we'll use BlockBench and Blender as examples.
+Many 3D modelling software come with a vertex control feature to let you see and modify the coordinates of every vertex. That includes:
 
-***BlockBench***
+- **BlockBench**, a popular software for Minecraft content modelling
+- **Blender**, a more general 3D modelling software for more advanced controls than BlockBench
 
-A popular software for Minecraft content modelling. Works with .bbmodel and .obj models.
+For .obj models, only Blender is needed. For .bbmodel models, both BlockBench and Blender are required.
 
-***Blender***
+***Steps***
+1. (.bbmodel only) Open your .bbmodel in BlockBench
+2. (.bbmodel only) Click File > Export > Export OBJ Model
+3. Import the .obj file in Blender, using Y as the forward axis, and -Z as the up axis. You'll see the train facing the sky, but this can make sure that the X, Y, and Z coordinates align with the in-game screen positioning. It is often to see 3D modelling software not sharing the same coordinate system as Minecraft and some mods
 
-A software targeted at 3D modelling and animation, with more advanced controls than BlockBench. Works with .obj models. For .bbmodel models, they need to be converted to .obj using BlockBench or other softwares.
+> BlockBench also has vertex control feature, but only for genetic models, which is not the case for many Minecraft models. Also, BlockBench lacks some essential options for import and shape resizing, which will make the vertices of your screen hard to align with the model. So for now, we do not recommend using BlockBench for vertex positioning. 
+
+4. Some models, especially those built-in MTR mod models, have repeated parts combined, meaning that you'll see many things cramped in one place. Find the part that you want to install the JavaScript screen and hide all other parts
+5. Create a plane
+6. Change from Object Mode to Edit Mode
+7. Now, you can select one of the vertices of the plane. Click Item on the right panel and you'll see inputs for X, Y, and Z coordinates. Adjust them to move the vertex to your desired position
+8. Tips: You can select multiple vertices with Shift key when clicking the vertices. When one or more vertices are selected, press G key to enter move mode, then move your mouse around to move the vertices
 
 ---
 
-Previous: [Before we start]() | Next: [Basic shapes, images, text]()
+Previous: [Before we start](./Before-we-start) | Next: [Basic shapes, images, text]()
