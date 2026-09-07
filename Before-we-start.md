@@ -15,4 +15,4 @@ You're free to modify and use the Template Resource Pack - whether you want to e
 
 ---
 
-Previous: [Home]() | Next: [Screen size & position](./Screen-size-&-position)
+Previous: [Home](../) | Next: [Screen size & position](./Screen-size-&-position)
