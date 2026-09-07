@@ -95,6 +95,7 @@ Inside each L3 array, there are 3 values: [value 1, value 2, value 3], represent
 In the pos section, only 2 screens are positioned: one at the left and one at the right. You might think of adding more L2 arrays in the pos section to add more screens onto the train, but in a special case, things can be done easier: if the screens that you want to add are in the same facing as the screens in the pos section, you can use offsets.
 
 ***What is "same facing"***
+
 It is often seen on vehicles with repeated structures, like doors and windows. Usually, on one side of a carriage, you not only see one, but several screens, each placed on top of a door or window. These screens on the same side would share the same facing.
 
 The offsets section can move and copy all screens defined in the pos section while keeping their facing. It contains a big array that holds 4 small arrays, each containing 3 values:
@@ -127,6 +128,8 @@ For .obj models, only Blender is needed. For .bbmodel models, both BlockBench an
 3. Import the .obj file in Blender, using Y as the forward axis, and -Z as the up axis. You'll see the train facing the sky, but this can make sure that the X, Y, and Z coordinates align with the in-game screen positioning. It is often to see 3D modelling software not sharing the same coordinate system as Minecraft and some mods
 
 > BlockBench also has vertex control feature, but only for genetic models, which is not the case for many Minecraft models. Also, BlockBench lacks some essential options for import and shape resizing, which will make the vertices of your screen hard to align with the model. So for now, we do not recommend using BlockBench for vertex positioning. 
+
+<img width="865" height="708" alt="head-up" src="https://github.com/user-attachments/assets/0533ced3-5513-446f-96fa-d1bcd14849d2" />
 
 4. Some models, especially those built-in MTR mod models, have repeated parts combined, meaning that you'll see many things cramped in one place. Find the part that you want to install the JavaScript screen and hide all other parts
 5. Create a plane
