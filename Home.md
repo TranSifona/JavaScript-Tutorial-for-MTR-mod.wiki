@@ -8,11 +8,11 @@ The Minecraft Transit Railway mod is a transport simulation mod. Thanks to the t
 
 Scripting for MTR mod is powerful, but given the huge scope of JavaScript, it might be confusing for new learners. Therefore, we've decided to make this set of tutorials.
 
+**[Are you ready? Let's go!](./Before-we-start)**
+
 ## Credits
 
 - [Jonathan Ho](https://github.com/jonafanho), author of MTR mod
 - [BX Zhang](https://github.com/zbx1425), author of NTE mod
 - [AmberFrost](https://github.com/AmberIsFrozen), author of JCM mod
-- [D3-E500]() and [shopvb](), who provided some vehicle models for demo
-
-### [Are you ready? Let's go!]()
+- [D3-E500](https://space.bilibili.com/1233173441) and [shopvb](https://space.bilibili.com/296834192), who provided some vehicle models for demo
