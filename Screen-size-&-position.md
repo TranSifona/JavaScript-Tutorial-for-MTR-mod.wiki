@@ -1,12 +1,10 @@
-# Screen size & position
-
 One of the most popular applications of scripting for MTR mod is to mimic real-world LCD or LED screens on vehicles. However, many people often stuck at moving it - If the screen isn't properly positioned, then you won't see it regardless of how many cool effects you've added.
 
 ## Challenging, but there are hacks
 
 Across different vehicles, the 3D model may differ significantly, so there're no simple presets to make your screen perfectly aligned to the position you want. The good news is, we'll introduce you a few helper tools, so you won't need to struggle for adjusting the parameters.
 
-If you already got your screen positioned at a good place, you may skip to the [next tutorial]().
+If you already got your screen positioned at a good place, you may skip to the [next tutorial](./Basic-shapes-images-text).
 
 ## Key concept
 
@@ -64,7 +62,7 @@ The [Template Resource Pack](https://modrinth.com/resourcepack/mtr-mod-m-train-w
 
 The main challenge comes from adjusting the values in pos and offsets.
 
-## pos - marks the initial screen positions
+## "pos" - marks the initial screen positions
 
 The pos section looks like some nested arrays:
 
@@ -90,7 +88,7 @@ Inside each L3 array, there are 3 values: [value 1, value 2, value 3], represent
 - Increasing value 2 moves the vertex further to up
 - Increasing value 3 moves the vertex further forward
 
-## offsets - for easy screen copying with same facing
+## "offsets" - for easy screen copying with same facing
 
 In the pos section, only 2 screens are positioned: one at the left and one at the right. You might think of adding more L2 arrays in the pos section to add more screens onto the train, but in a special case, things can be done easier: if the screens that you want to add are in the same facing as the screens in the pos section, you can use offsets.
 
@@ -129,8 +127,6 @@ For .obj models, only Blender is needed. For .bbmodel models, both BlockBench an
 
 > BlockBench also has vertex control feature, but only for genetic models, which is not the case for many Minecraft models. Also, BlockBench lacks some essential options for import and shape resizing, which will make the vertices of your screen hard to align with the model. So for now, we do not recommend using BlockBench for vertex positioning. 
 
-<img width="865" height="708" alt="head-up" src="https://github.com/user-attachments/assets/0533ced3-5513-446f-96fa-d1bcd14849d2" />
-
 4. Some models, especially those built-in MTR mod models, have repeated parts combined, meaning that you'll see many things cramped in one place. Find the part that you want to install the JavaScript screen and hide all other parts
 5. Create a plane
 6. Change from Object Mode to Edit Mode
@@ -139,4 +135,4 @@ For .obj models, only Blender is needed. For .bbmodel models, both BlockBench an
 
 ---
 
-Previous: [Before we start](./Before-we-start) | Next: [Basic shapes, images, text]()
+Previous: [Before we start](./Before-we-start) | Next: [Basic shapes, images, text](./Basic-shapes-images-text)
