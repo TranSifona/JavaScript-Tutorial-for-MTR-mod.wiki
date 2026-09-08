@@ -8,7 +8,7 @@ The Minecraft Transit Railway mod is a transport simulation mod. Thanks to the t
 
 Scripting for MTR mod is powerful, but given the huge scope of JavaScript, it might be confusing for new learners. Therefore, we've decided to make this set of tutorials.
 
-**[Are you ready? Let's go!](./Before-we-start)**
+**[Are you ready? Let's go!](./0.-Before-we-start)**
 
 ## Credits
 
