@@ -33,7 +33,7 @@ Refer to the user manual of your simulator to see how to change the renderer.
 1. Disable all resource packs other than the Template Resource Pack
 2. Board the M-Train (Normal) with InfoPanels and ride from the starting station to the terminus
 3. During the ride, check the screen to see if it is hidden the whole time, or hidden / freezed just during some time
-4. Check the latest.log (in your Minecraft version folder - logs folder) and find a sentence with words like "ERROR", "M-Train (Normal) with InfoPanels", "tsfn-infopanel-js". If you see such sentence, then it might be caused by our code. You may report to us by sending us the sentence you saw, and tell us at which part of the route you're seeing issues on the screen
+4. Check the latest.log (in your Minecraft version folder - logs folder) and find a sentence with words like "ERROR", "M-Train (Normal) with InfoPanels", "tsfn-infopanel-js". If you see such sentence, then it might be caused by our code. You may **[report to us](https://github.com/TranSifona/JavaScript-Tutorial-for-MTR-mod/issues)** by sending us the sentence you saw, and tell us at which part of the route you're seeing issues on the screen
 
 ---
 [Back to home](https://github.com/TranSifona/JavaScript-Tutorial-for-MTR-mod/wiki)
