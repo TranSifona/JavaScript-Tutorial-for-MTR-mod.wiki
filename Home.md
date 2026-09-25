@@ -10,6 +10,10 @@ Scripting for MTR mod is powerful, but given the huge scope of JavaScript, it mi
 
 **[Are you ready? Let's go!](./0.-Before-we-start)**
 
+## Can't see the screen?
+
+Read [this](./Can't-see-the-screen%3F) if you can't see the screen in the Template Resource Pack.
+
 ## Credits
 
 - [Jonathan Ho](https://github.com/jonafanho), author of MTR mod
