@@ -14,6 +14,12 @@ Scripting for MTR mod is powerful, but given the huge scope of JavaScript, it mi
 
 Read [this](./Can't-see-the-screen%3F) if you can't see the screen in the Template Resource Pack.
 
+## Resources
+
+- [YouTube channel](https://www.youtube.com/@transifona/)
+- [M-Train with InfoPanels](https://modrinth.com/resourcepack/mtr-mod-m-train-with-infopanels/versions/), the Template Resource Pack for our tutorial
+- [Example code](https://transifona.pages.dev/example-code.html?lang=en/)
+
 ## Credits
 
 - [Jonathan Ho](https://github.com/jonafanho), author of MTR mod
