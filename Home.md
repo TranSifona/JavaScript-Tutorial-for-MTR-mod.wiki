@@ -19,7 +19,7 @@ Read [this](./Can't-see-the-screen%3F) if you can't see the screen in the Templa
 - [Example code](https://github.com/TranSifona/JavaScript-Tutorial-for-MTR-mod/tree/main/example-code/)
 - [YouTube channel](https://www.youtube.com/@transifona/)
 - [M-Train with InfoPanels](https://modrinth.com/resourcepack/mtr-mod-m-train-with-infopanels/versions/), the Template Resource Pack for our tutorial
-- [Screen Designer](https://https://transifona-lcd-tool.pages.dev/index.html?lang=en), a tool for adding LCD content easily
+- [Screen Designer](https://transifona-lcd-tool.pages.dev/index.html?lang=en), a tool for adding LCD content easily
 
 ## Credits
 
